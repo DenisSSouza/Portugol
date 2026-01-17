@@ -1,0 +1,25 @@
+Variáveis
+
+real valor_produto
+real valor_porcentagem
+real resultado_desconto
+real resultado_juros
+
+Algoritmo 
+
+
+1.Pedir pro usuário informar o valor.
+2. Guardar valor .
+3. Pedir pro usuário informar o valor de porcentagem.
+4. Guardar o valor da porcentagem.
+5. Perguntar para o usuário se o tipo de cálculo percentual será de juros ou de desconto.
+6  Se for de juros seguir para o passo 11.
+7  Se for de desconto seguir para o passo 9.
+8  Se for para fazer os dois cálculos fazer os passos 9 e 11.
+9. Calcule o desconto da porcentagem informada sobre o valor do produto.
+10. Imprima na tela o resultado do desconto.
+11. Calcule o juros da porcentagem informada sobre o valor do produto.
+12. Imprima o resultado do juros na tela.
+13. Pergunte ao usuário se deseja refazer os cálculos.
+14  Se sim voltar ao passo 1.
+15. Se não, finalizar o programa.
